@@ -1,0 +1,695 @@
+
+{
+  "header": {
+    "reportVersion": 5,
+    "event": "Exception",
+    "trigger": "Exception",
+    "filename": "report.20250831.213116.92540.0.001.json",
+    "dumpEventTime": "2025-08-31T21:31:16Z",
+    "dumpEventTimeStamp": "1756650676172",
+    "processId": 92540,
+    "threadId": 0,
+    "cwd": "C:\\Users\\Ailyn S.k\\Desktop\\Node.js Basic",
+    "commandLine": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "--report-uncaught-exception",
+      "--report-on-signal",
+      "\\",
+      "--report-on-fatalerror",
+      "report.mjs"
+    ],
+    "nodejsVersion": "v22.18.0",
+    "wordSize": 64,
+    "arch": "x64",
+    "platform": "win32",
+    "componentVersions": {
+      "acorn": "8.15.0",
+      "ada": "2.9.2",
+      "amaro": "1.1.0",
+      "ares": "1.34.5",
+      "brotli": "1.1.0",
+      "cjs_module_lexer": "2.1.0",
+      "cldr": "47.0",
+      "icu": "77.1",
+      "llhttp": "9.3.0",
+      "modules": "127",
+      "napi": "10",
+      "nbytes": "0.1.1",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.64.0",
+      "node": "22.18.0",
+      "openssl": "3.0.16",
+      "simdjson": "3.13.0",
+      "simdutf": "6.4.2",
+      "sqlite": "3.50.2",
+      "tz": "2025b",
+      "undici": "6.21.2",
+      "unicode": "16.0",
+      "uv": "1.51.0",
+      "uvwasi": "0.0.21",
+      "v8": "12.4.254.21-node.27",
+      "zlib": "1.3.1-470d3a2",
+      "zstd": "1.5.7"
+    },
+    "release": {
+      "name": "node",
+      "lts": "Jod",
+      "headersUrl": "https://nodejs.org/download/release/v22.18.0/node-v22.18.0-headers.tar.gz",
+      "sourceUrl": "https://nodejs.org/download/release/v22.18.0/node-v22.18.0.tar.gz",
+      "libUrl": "https://nodejs.org/download/release/v22.18.0/win-x64/node.lib"
+    },
+    "osName": "Windows_NT",
+    "osRelease": "10.0.26100",
+    "osVersion": "Windows 11 Home Single Language",
+    "osMachine": "x86_64",
+    "cpus": [
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 6156796,
+        "nice": 0,
+        "sys": 12133000,
+        "idle": 191376125,
+        "irq": 3279484
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 6011531,
+        "nice": 0,
+        "sys": 5322203,
+        "idle": 198332125,
+        "irq": 580890
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 18854750,
+        "nice": 0,
+        "sys": 14108125,
+        "idle": 176702984,
+        "irq": 2035359
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 13839843,
+        "nice": 0,
+        "sys": 9496578,
+        "idle": 186329437,
+        "irq": 674015
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 5360031,
+        "nice": 0,
+        "sys": 2405640,
+        "idle": 201900187,
+        "irq": 296859
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 5274250,
+        "nice": 0,
+        "sys": 2311421,
+        "idle": 202080187,
+        "irq": 279859
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 4657984,
+        "nice": 0,
+        "sys": 2039140,
+        "idle": 202968734,
+        "irq": 318031
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 4652109,
+        "nice": 0,
+        "sys": 1902453,
+        "idle": 203111296,
+        "irq": 269078
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 6435578,
+        "nice": 0,
+        "sys": 2685156,
+        "idle": 200545125,
+        "irq": 313390
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 6529937,
+        "nice": 0,
+        "sys": 2623890,
+        "idle": 200512031,
+        "irq": 296000
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 18666453,
+        "nice": 0,
+        "sys": 10538140,
+        "idle": 180461265,
+        "irq": 742453
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 15412984,
+        "nice": 0,
+        "sys": 9309187,
+        "idle": 184943687,
+        "irq": 616578
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 8052296,
+        "nice": 0,
+        "sys": 3640843,
+        "idle": 197972718,
+        "irq": 368281
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 8064890,
+        "nice": 0,
+        "sys": 3601375,
+        "idle": 197999593,
+        "irq": 349421
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 11223671,
+        "nice": 0,
+        "sys": 5638062,
+        "idle": 192804125,
+        "irq": 480343
+      },
+      {
+        "model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+        "speed": 3793,
+        "user": 11045718,
+        "nice": 0,
+        "sys": 5549250,
+        "idle": 193070890,
+        "irq": 456546
+      }
+    ],
+    "networkInterfaces": [
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "04:68:74:9e:47:ab",
+        "address": "2404:c0:a701:5e07:3467:125f:f3bc:8c59",
+        "netmask": "ffff:ffff:ffff:ffff::",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "04:68:74:9e:47:ab",
+        "address": "2404:c0:a701:5e07:c87c:c8ef:60dc:7f5e",
+        "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "04:68:74:9e:47:ab",
+        "address": "fe80::969f:1f67:9c08:49a3",
+        "netmask": "ffff:ffff:ffff:ffff::",
+        "family": "IPv6",
+        "scopeid": 18
+      },
+      {
+        "name": "Wi-Fi",
+        "internal": false,
+        "mac": "04:68:74:9e:47:ab",
+        "address": "192.168.100.103",
+        "netmask": "255.255.255.0",
+        "family": "IPv4"
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "::1",
+        "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "127.0.0.1",
+        "netmask": "255.0.0.0",
+        "family": "IPv4"
+      }
+    ],
+    "host": "MSI"
+  },
+  "javascriptStack": {
+    "message": "Error: Cannot find module 'C:\\'",
+    "stack": [
+      "at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)",
+      "at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)",
+      "at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)",
+      "at Function._load (node:internal/modules/cjs/loader:1175:37)",
+      "at TracingChannel.traceSync (node:diagnostics_channel:322:14)",
+      "at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)",
+      "at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)"
+    ],
+    "errorProperties": {
+      "code": "MODULE_NOT_FOUND",
+      "requireStack": ""
+    }
+  },
+  "javascriptHeap": {
+    "totalMemory": 5599232,
+    "executableMemory": 262144,
+    "totalCommittedMemory": 5599232,
+    "availableMemory": 4341846024,
+    "totalGlobalHandlesMemory": 8192,
+    "usedGlobalHandlesMemory": 2272,
+    "usedMemory": 4361696,
+    "memoryLimit": 4345298944,
+    "mallocedMemory": 163912,
+    "externalMemory": 1566621,
+    "peakMallocedMemory": 139536,
+    "nativeContextCount": 1,
+    "detachedContextCount": 0,
+    "doesZapGarbage": 0,
+    "heapSpaces": {
+      "read_only_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "new_space": {
+        "memorySize": 1048576,
+        "committedMemory": 1048576,
+        "capacity": 1030912,
+        "used": 432480,
+        "available": 598432
+      },
+      "old_space": {
+        "memorySize": 2928640,
+        "committedMemory": 2928640,
+        "capacity": 2874992,
+        "used": 2773440,
+        "available": 101552
+      },
+      "code_space": {
+        "memorySize": 262144,
+        "committedMemory": 262144,
+        "capacity": 245728,
+        "used": 22464,
+        "available": 223264
+      },
+      "shared_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "trusted_space": {
+        "memorySize": 1089536,
+        "committedMemory": 1089536,
+        "capacity": 1063304,
+        "used": 871152,
+        "available": 192152
+      },
+      "new_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 1030912,
+        "used": 0,
+        "available": 1030912
+      },
+      "large_object_space": {
+        "memorySize": 270336,
+        "committedMemory": 270336,
+        "capacity": 262160,
+        "used": 262160,
+        "available": 0
+      },
+      "code_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "shared_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "trusted_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      }
+    }
+  },
+  "nativeStack": [
+    {
+      "pc": "0x00007ff66409032b",
+      "symbol": "node::GetNodeReport+13547"
+    },
+    {
+      "pc": "0x00007ff6640948a6",
+      "symbol": "node::TriggerNodeReport+3286"
+    },
+    {
+      "pc": "0x00007ff6640938f9",
+      "symbol": "node::TriggerNodeReport+3449"
+    },
+    {
+      "pc": "0x00007ff664092bc1",
+      "symbol": "node::TriggerNodeReport+65"
+    },
+    {
+      "pc": "0x00007ff6641356fa",
+      "symbol": "node::OnFatalError+3658"
+    },
+    {
+      "pc": "0x00007ff664136c07",
+      "symbol": "node::OnFatalError+9047"
+    },
+    {
+      "pc": "0x00007ff664134ee3",
+      "symbol": "node::OnFatalError+1587"
+    },
+    {
+      "pc": "0x00007ff664b5305f",
+      "symbol": "v8::base::CPU::has_sse41+15151"
+    },
+    {
+      "pc": "0x00007ff664b52ea2",
+      "symbol": "v8::base::CPU::has_sse41+14706"
+    },
+    {
+      "pc": "0x00007ff664b6577e",
+      "symbol": "v8::base::CPU::has_sse41+90702"
+    },
+    {
+      "pc": "0x00007ff664b77cd1",
+      "symbol": "v8::Isolate::NumberOfHeapSpaces+2113"
+    },
+    {
+      "pc": "0x00007ff664b777d3",
+      "symbol": "v8::Isolate::NumberOfHeapSpaces+835"
+    },
+    {
+      "pc": "0x00007ff664c8b5f4",
+      "symbol": "v8::Function::Call+308"
+    },
+    {
+      "pc": "0x00007ff664159d25",
+      "symbol": "node::OnFatalError+152693"
+    },
+    {
+      "pc": "0x00007ff664159f8c",
+      "symbol": "node::OnFatalError+153308"
+    },
+    {
+      "pc": "0x00007ff664099886",
+      "symbol": "node::TriggerNodeReport+23734"
+    },
+    {
+      "pc": "0x00007ff66417e7b2",
+      "symbol": "node::Start+114"
+    },
+    {
+      "pc": "0x00007ff66417f2ad",
+      "symbol": "node::Start+2925"
+    },
+    {
+      "pc": "0x00007ff66421118a",
+      "symbol": "node::LoadEnvironment+234"
+    },
+    {
+      "pc": "0x00007ff6640d6e8a",
+      "symbol": "v8_inspector::protocol::Binary::operator=+124714"
+    },
+    {
+      "pc": "0x00007ff66417fa00",
+      "symbol": "node::Start+4800"
+    },
+    {
+      "pc": "0x00007ff66417e75e",
+      "symbol": "node::Start+30"
+    },
+    {
+      "pc": "0x00007ff663eef14c",
+      "symbol": "AES_cbc_encrypt+157564"
+    },
+    {
+      "pc": "0x00007ff665a00a3c",
+      "symbol": "inflateValidate+40748"
+    },
+    {
+      "pc": "0x00007ffccd19e8d7",
+      "symbol": "BaseThreadInitThunk+23"
+    },
+    {
+      "pc": "0x00007ffcce07c34c",
+      "symbol": "RtlUserThreadStart+44"
+    }
+  ],
+  "resourceUsage": {
+    "free_memory": 4521205760,
+    "total_memory": 16378056704,
+    "rss": 33542144,
+    "available_memory": 4521168896,
+    "userCpuSeconds": 0.031,
+    "kernelCpuSeconds": 0.046,
+    "cpuConsumptionPercent": 7.7,
+    "userCpuConsumptionPercent": 3.1,
+    "kernelCpuConsumptionPercent": 4.6,
+    "maxRss": 55001088,
+    "pageFaults": {
+      "IORequired": 14013,
+      "IONotRequired": 0
+    },
+    "fsActivity": {
+      "reads": 0,
+      "writes": 5
+    }
+  },
+  "uvthreadResourceUsage": {
+    "userCpuSeconds": 0.031,
+    "kernelCpuSeconds": 0.046,
+    "cpuConsumptionPercent": 7.7,
+    "userCpuConsumptionPercent": 3.1,
+    "kernelCpuConsumptionPercent": 4.6,
+    "fsActivity": {
+      "reads": 0,
+      "writes": 0
+    }
+  },
+  "libuv": [
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510cbf1fd0"
+    },
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x00007ff668e00b30"
+    },
+    {
+      "type": "timer",
+      "is_active": false,
+      "is_referenced": false,
+      "address": "0x000002510e72d168",
+      "repeat": 0,
+      "firesInMsFromNow": -721730362,
+      "expired": true
+    },
+    {
+      "type": "check",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510e72d208"
+    },
+    {
+      "type": "idle",
+      "is_active": false,
+      "is_referenced": true,
+      "address": "0x000002510e72d280"
+    },
+    {
+      "type": "prepare",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510e72d2f8"
+    },
+    {
+      "type": "check",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510e72d370"
+    },
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510e72d3e8"
+    },
+    {
+      "type": "tty",
+      "is_active": false,
+      "is_referenced": true,
+      "address": "0x000002510cbe76c0",
+      "width": 57,
+      "height": 13,
+      "writeQueueSize": 0,
+      "readable": false,
+      "writable": true
+    },
+    {
+      "type": "signal",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000002510e7a08b0",
+      "signum": 28,
+      "signal": "SIGWINCH"
+    },
+    {
+      "type": "loop",
+      "is_active": false,
+      "address": "0x00007ff66908d3b0",
+      "loopIdleTimeSeconds": 0
+    }
+  ],
+  "workers": [
+  ],
+  "environmentVariables": {
+    "ALLUSERSPROFILE": "C:\\ProgramData",
+    "APPDATA": "C:\\Users\\Ailyn S.k\\AppData\\Roaming",
+    "ChocolateyInstall": "C:\\ProgramData\\chocolatey",
+    "ChocolateyLastPathUpdate": "134005255797650892",
+    "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_106680_EULDBUDBBBXPINXS",
+    "CommonProgramFiles": "C:\\Program Files\\Common Files",
+    "CommonProgramFiles(x86)": "C:\\Program Files (x86)\\Common Files",
+    "CommonProgramW6432": "C:\\Program Files\\Common Files",
+    "COMPUTERNAME": "MSI",
+    "ComSpec": "C:\\Windows\\system32\\cmd.exe",
+    "DriverData": "C:\\Windows\\System32\\Drivers\\DriverData",
+    "EFC_73804_1592913036": "1",
+    "HOMEDRIVE": "C:",
+    "HOMEPATH": "\\Users\\Ailyn S.k",
+    "LOCALAPPDATA": "C:\\Users\\Ailyn S.k\\AppData\\Local",
+    "LOGONSERVER": "\\\\MSI",
+    "NUMBER_OF_PROCESSORS": "16",
+    "OneDrive": "C:\\Users\\Ailyn S.k\\OneDrive",
+    "OneDriveConsumer": "C:\\Users\\Ailyn S.k\\OneDrive",
+    "ORIGINAL_XDG_CURRENT_DESKTOP": "undefined",
+    "OS": "Windows_NT",
+    "Path": "C:\\Python313\\Scripts\\;C:\\Python313\\;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\Program Files\\Git\\cmd;C:\\Program Files\\nodejs\\;C:\\ProgramData\\chocolatey\\bin;C:\\Users\\Ailyn S.k\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Ailyn S.k\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Ailyn S.k\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Ailyn S.k\\AppData\\Roaming\\npm;c:\\Users\\Ailyn S.k\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand",
+    "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW;.CPL",
+    "PROCESSOR_ARCHITECTURE": "AMD64",
+    "PROCESSOR_IDENTIFIER": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "PROCESSOR_LEVEL": "25",
+    "PROCESSOR_REVISION": "7502",
+    "ProgramData": "C:\\ProgramData",
+    "ProgramFiles": "C:\\Program Files",
+    "ProgramFiles(x86)": "C:\\Program Files (x86)",
+    "ProgramW6432": "C:\\Program Files",
+    "PSModulePath": "C:\\Users\\Ailyn S.k\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules",
+    "PUBLIC": "C:\\Users\\Public",
+    "SESSIONNAME": "Console",
+    "SystemDrive": "C:",
+    "SystemRoot": "C:\\Windows",
+    "TEMP": "C:\\Users\\AILYNS~1.K\\AppData\\Local\\Temp",
+    "TMP": "C:\\Users\\AILYNS~1.K\\AppData\\Local\\Temp",
+    "USERDOMAIN": "MSI",
+    "USERDOMAIN_ROAMINGPROFILE": "MSI",
+    "USERNAME": "Ailyn S.k",
+    "USERPROFILE": "C:\\Users\\Ailyn S.k",
+    "windir": "C:\\Windows",
+    "TERM_PROGRAM": "vscode",
+    "TERM_PROGRAM_VERSION": "1.103.2",
+    "LANG": "en_US.UTF-8",
+    "COLORTERM": "truecolor",
+    "GIT_ASKPASS": "c:\\Users\\Ailyn S.k\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass.sh",
+    "VSCODE_GIT_ASKPASS_NODE": "C:\\Users\\Ailyn S.k\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "VSCODE_GIT_ASKPASS_EXTRA_ARGS": "",
+    "VSCODE_GIT_ASKPASS_MAIN": "c:\\Users\\Ailyn S.k\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass-main.js",
+    "VSCODE_GIT_IPC_HANDLE": "\\\\.\\pipe\\vscode-git-8f62d6bcf1-sock",
+    "VSCODE_INJECTION": "1"
+  },
+  "sharedObjects": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Windows\\SYSTEM32\\ntdll.dll",
+    "C:\\Windows\\System32\\KERNEL32.DLL",
+    "C:\\Windows\\System32\\KERNELBASE.dll",
+    "C:\\Windows\\System32\\WS2_32.dll",
+    "C:\\Windows\\System32\\RPCRT4.dll",
+    "C:\\Windows\\SYSTEM32\\dbghelp.dll",
+    "C:\\Windows\\System32\\CRYPT32.dll",
+    "C:\\Windows\\System32\\ucrtbase.dll",
+    "C:\\Windows\\System32\\ADVAPI32.dll",
+    "C:\\Windows\\System32\\combase.dll",
+    "C:\\Windows\\System32\\msvcrt.dll",
+    "C:\\Windows\\System32\\OLEAUT32.dll",
+    "C:\\Windows\\System32\\sechost.dll",
+    "C:\\Windows\\System32\\msvcp_win.dll",
+    "C:\\Windows\\System32\\USER32.dll",
+    "C:\\Windows\\System32\\win32u.dll",
+    "C:\\Windows\\System32\\GDI32.dll",
+    "C:\\Windows\\System32\\gdi32full.dll",
+    "C:\\Windows\\System32\\ole32.dll",
+    "C:\\Windows\\System32\\SHELL32.dll",
+    "C:\\Windows\\System32\\wintypes.dll",
+    "C:\\Windows\\SYSTEM32\\IPHLPAPI.DLL",
+    "C:\\Windows\\SYSTEM32\\bcrypt.dll",
+    "C:\\Windows\\SYSTEM32\\USERENV.dll",
+    "C:\\Windows\\SYSTEM32\\WINMM.dll",
+    "C:\\Windows\\SYSTEM32\\dbgcore.DLL",
+    "C:\\Windows\\SYSTEM32\\CRYPTBASE.DLL",
+    "C:\\Windows\\System32\\IMM32.DLL",
+    "C:\\Windows\\SYSTEM32\\powrprof.dll",
+    "C:\\Windows\\SYSTEM32\\UMPDC.dll",
+    "C:\\Windows\\system32\\uxtheme.dll",
+    "C:\\Windows\\system32\\mswsock.dll",
+    "C:\\Windows\\System32\\bcryptprimitives.dll",
+    "C:\\Windows\\SYSTEM32\\kernel.appcore.dll",
+    "C:\\Windows\\System32\\NSI.dll",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc6.DLL",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc.DLL",
+    "C:\\Windows\\SYSTEM32\\DNSAPI.dll",
+    "C:\\Windows\\system32\\napinsp.dll",
+    "C:\\Windows\\System32\\winrnr.dll",
+    "C:\\Windows\\system32\\nlansp_c.dll",
+    "C:\\Windows\\system32\\wshbth.dll"
+  ]
+}

@@ -1,0 +1,9 @@
+Hello world
+Ups
+┌─────────┬─────────────┐
+│ (index) │ Values      │
+├─────────┼─────────────┤
+│ name    │ 'Ailyn'     │
+│ age     │ 22          │
+│ address │ 'Indonesia' │
+└─────────┴─────────────┘
